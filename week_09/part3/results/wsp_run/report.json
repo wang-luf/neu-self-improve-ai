@@ -1,0 +1,180 @@
+{
+ "eval_step0": {
+  "n": 70,
+  "strict_format_ok": 0.2857142857142857,
+  "strict_mean_reward": -0.7852239663430259,
+  "lenient_format_ok": 1.0,
+  "lenient_mean_reward": -0.14454462949877644,
+  "by_family": {
+   "acrobot": {
+    "n": 1,
+    "strict": -1.0,
+    "lenient": -0.5
+   },
+   "cartpole": {
+    "n": 17,
+    "strict": -0.94,
+    "lenient": -0.181
+   },
+   "cliffwalking": {
+    "n": 1,
+    "strict": -1.0,
+    "lenient": 0.365
+   },
+   "gridworld": {
+    "n": 43,
+    "strict": -0.674,
+    "lenient": -0.104
+   },
+   "mountaincar": {
+    "n": 7,
+    "strict": -1.0,
+    "lenient": -0.345
+   },
+   "taxi": {
+    "n": 1,
+    "strict": -1.0,
+    "lenient": -0.012
+   }
+  },
+  "named": {
+   "CliffWalking-v1": {
+    "strict_return": null,
+    "lenient_return": -871.64,
+    "lenient_valid_lines": 24,
+    "lenient_invalid_lines": 24
+   },
+   "Taxi-v4": {
+    "strict_return": null,
+    "lenient_return": -772.7,
+    "lenient_valid_lines": 16,
+    "lenient_invalid_lines": 0
+   },
+   "CartPole-v1": {
+    "strict_return": null,
+    "lenient_return": 44.63,
+    "lenient_valid_lines": 12,
+    "lenient_invalid_lines": 0
+   },
+   "MountainCar-v0": {
+    "strict_return": null,
+    "lenient_return": -200.0,
+    "lenient_valid_lines": 1,
+    "lenient_invalid_lines": 5
+   },
+   "Acrobot-v1": {
+    "strict_return": null,
+    "lenient_return": -200.0,
+    "lenient_valid_lines": 0,
+    "lenient_invalid_lines": 6
+   },
+   "FrozenLake8x8-v1": {
+    "strict_return": null,
+    "lenient_return": 0.02,
+    "lenient_valid_lines": 29,
+    "lenient_invalid_lines": 1
+   }
+  }
+ },
+ "eval_step1": {
+  "n": 70,
+  "strict_format_ok": 0.34285714285714286,
+  "strict_mean_reward": -0.7071535595510455,
+  "lenient_format_ok": 1.0,
+  "lenient_mean_reward": -0.14604242418010033,
+  "by_family": {
+   "acrobot": {
+    "n": 1,
+    "strict": -1.0,
+    "lenient": -0.368
+   },
+   "cartpole": {
+    "n": 17,
+    "strict": -0.827,
+    "lenient": -0.21
+   },
+   "cliffwalking": {
+    "n": 1,
+    "strict": -0.245,
+    "lenient": -0.178
+   },
+   "gridworld": {
+    "n": 43,
+    "strict": -0.609,
+    "lenient": -0.072
+   },
+   "mountaincar": {
+    "n": 7,
+    "strict": -1.0,
+    "lenient": -0.429
+   },
+   "taxi": {
+    "n": 1,
+    "strict": -1.0,
+    "lenient": -0.003
+   }
+  },
+  "named": {
+   "CliffWalking-v1": {
+    "strict_return": -2045.63,
+    "lenient_return": -2638.18,
+    "lenient_valid_lines": 24,
+    "lenient_invalid_lines": 0
+   },
+   "Taxi-v4": {
+    "strict_return": null,
+    "lenient_return": -765.77,
+    "lenient_valid_lines": 23,
+    "lenient_invalid_lines": 0
+   },
+   "CartPole-v1": {
+    "strict_return": null,
+    "lenient_return": 8.73,
+    "lenient_valid_lines": 7,
+    "lenient_invalid_lines": 1
+   },
+   "MountainCar-v0": {
+    "strict_return": null,
+    "lenient_return": -200.0,
+    "lenient_valid_lines": 0,
+    "lenient_invalid_lines": 6
+   },
+   "Acrobot-v1": {
+    "strict_return": null,
+    "lenient_return": -200.0,
+    "lenient_valid_lines": 64,
+    "lenient_invalid_lines": 74
+   },
+   "FrozenLake8x8-v1": {
+    "strict_return": null,
+    "lenient_return": 0.02,
+    "lenient_valid_lines": 0,
+    "lenient_invalid_lines": 34
+   }
+  }
+ },
+ "rollouts_step1": {
+  "n": 32,
+  "strict_format_ok": 0.59375,
+  "strict_mean_reward": -0.5916349254062393,
+  "lenient_format_ok": 0.9375,
+  "lenient_mean_reward": -0.2513759315416214,
+  "by_family": {
+   "cartpole": {
+    "n": 8,
+    "strict": -0.57,
+    "lenient": -0.294
+   },
+   "gridworld": {
+    "n": 20,
+    "strict": -0.598,
+    "lenient": -0.214
+   },
+   "mountaincar": {
+    "n": 4,
+    "strict": -0.604,
+    "lenient": -0.354
+   }
+  }
+ }
+}

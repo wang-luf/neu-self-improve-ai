@@ -1,0 +1,10 @@
+[
+  {
+    "model_id": "m0d694a96",
+    "seed": 102,
+    "arch": "tfm",
+    "role": "base",
+    "params_sha256": "c552e1a772ca0e5108bf0dfe3edc6d07a2e92ee615fb5706724d6e71f976b650",
+    "vselect_acc": 0.997
+  }
+]

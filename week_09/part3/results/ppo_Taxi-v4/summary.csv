@@ -1,0 +1,5 @@
+environment,algorithm,mean_final_100_return,sd_across_seeds
+Taxi-v4,REINFORCE,-200.00,0.00
+Taxi-v4,REINFORCE + baseline,-200.00,0.00
+Taxi-v4,Actor-Critic,-200.45,0.24
+Taxi-v4,PPO,-201.32,0.21

@@ -1,0 +1,5 @@
+environment,algorithm,mean_final_100_return,sd_across_seeds
+CartPole-v1,REINFORCE,129.75,61.75
+CartPole-v1,REINFORCE + baseline,39.06,51.03
+CartPole-v1,Actor-Critic,24.62,3.84
+CartPole-v1,PPO,164.35,21.27

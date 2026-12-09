@@ -1,0 +1,2 @@
+environment,algorithm,mean_final_100_return,sd_across_seeds
+FrozenLake8x8-v1,PPO,0.88,0.00

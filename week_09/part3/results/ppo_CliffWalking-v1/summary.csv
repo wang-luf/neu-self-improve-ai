@@ -1,0 +1,5 @@
+environment,algorithm,mean_final_100_return,sd_across_seeds
+CliffWalking-v1,REINFORCE,-200.00,0.00
+CliffWalking-v1,REINFORCE + baseline,-200.00,0.00
+CliffWalking-v1,Actor-Critic,-200.00,0.00
+CliffWalking-v1,PPO,-207.26,1.51

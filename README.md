@@ -23,7 +23,6 @@ and [source provenance](week_09/SOURCE_PROVENANCE.md).
 The 25-step run did not show a measurable Flow-GRPO gain over the base
 planner; the report explains the reward trend and deviations from the paper.
 
-
 ## Week 9 Final Project Part 2 — AgentFlow on WebInstruct-verified
 
 Part 2 includes a 25-step Flow-GRPO LoRA run, four 1,000-question evaluation
@@ -40,3 +39,11 @@ sets, paired scorer analysis, training artifacts and the run report. See
 
 The report notes that the task-trained planner leads numerically but the
 planner-to-planner differences are not statistically significant.
+
+## Week 9 Final Project Part 3 — weight-space programming
+
+The Part 3 report includes five Week 5/7 environments and a sixth FrozenLake
+case, the one-step Qwen2.5-7B PPO+LoRA WSP trainer, CPU WeightCode/SCAN extra
+credit, and the four-slide presentation. See [the report](week_09/part3/README.md)
+and [the PPT](week_09/part3/slides/week09_part3_slides.pptx). The Astra comparison
+uses Claude as a proxy, as disclosed in the report.

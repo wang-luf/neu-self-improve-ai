@@ -1,0 +1,71 @@
+
+CliffWalking-v1 — PPO: 500 episodes × 3 seeds
+PPO CliffWalking-v1  seed= 7 update=   1 episodes=   1/500 recent_return=-1784.00
+PPO CliffWalking-v1  seed= 7 update=  21 episodes=  27/500 recent_return= -972.20
+PPO CliffWalking-v1  seed= 7 update=  41 episodes=  52/500 recent_return= -244.55
+PPO CliffWalking-v1  seed= 7 update=  61 episodes=  78/500 recent_return= -219.80
+PPO CliffWalking-v1  seed= 7 update=  81 episodes= 103/500 recent_return= -219.80
+PPO CliffWalking-v1  seed= 7 update= 101 episodes= 129/500 recent_return= -209.90
+PPO CliffWalking-v1  seed= 7 update= 121 episodes= 155/500 recent_return= -200.00
+PPO CliffWalking-v1  seed= 7 update= 141 episodes= 180/500 recent_return= -204.95
+PPO CliffWalking-v1  seed= 7 update= 161 episodes= 206/500 recent_return= -204.95
+PPO CliffWalking-v1  seed= 7 update= 181 episodes= 231/500 recent_return= -204.95
+PPO CliffWalking-v1  seed= 7 update= 201 episodes= 257/500 recent_return= -209.90
+PPO CliffWalking-v1  seed= 7 update= 221 episodes= 283/500 recent_return= -214.85
+PPO CliffWalking-v1  seed= 7 update= 241 episodes= 308/500 recent_return= -209.90
+PPO CliffWalking-v1  seed= 7 update= 261 episodes= 334/500 recent_return= -214.85
+PPO CliffWalking-v1  seed= 7 update= 281 episodes= 359/500 recent_return= -214.85
+PPO CliffWalking-v1  seed= 7 update= 301 episodes= 385/500 recent_return= -209.90
+PPO CliffWalking-v1  seed= 7 update= 321 episodes= 411/500 recent_return= -219.80
+PPO CliffWalking-v1  seed= 7 update= 341 episodes= 436/500 recent_return= -214.85
+PPO CliffWalking-v1  seed= 7 update= 361 episodes= 462/500 recent_return= -200.00
+PPO CliffWalking-v1  seed= 7 update= 381 episodes= 487/500 recent_return= -214.85
+PPO CliffWalking-v1  seed=17 update=   1 episodes=   1/500 recent_return=-1982.00
+PPO CliffWalking-v1  seed=17 update=  21 episodes=  26/500 recent_return=-1100.90
+PPO CliffWalking-v1  seed=17 update=  41 episodes=  52/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=17 update=  61 episodes=  78/500 recent_return= -224.75
+PPO CliffWalking-v1  seed=17 update=  81 episodes= 103/500 recent_return= -214.85
+PPO CliffWalking-v1  seed=17 update= 101 episodes= 129/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=17 update= 121 episodes= 154/500 recent_return= -219.80
+PPO CliffWalking-v1  seed=17 update= 141 episodes= 180/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=17 update= 161 episodes= 206/500 recent_return= -200.00
+PPO CliffWalking-v1  seed=17 update= 181 episodes= 231/500 recent_return= -224.75
+PPO CliffWalking-v1  seed=17 update= 201 episodes= 257/500 recent_return= -200.00
+PPO CliffWalking-v1  seed=17 update= 221 episodes= 282/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=17 update= 241 episodes= 308/500 recent_return= -200.00
+PPO CliffWalking-v1  seed=17 update= 261 episodes= 334/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=17 update= 281 episodes= 359/500 recent_return= -219.80
+PPO CliffWalking-v1  seed=17 update= 301 episodes= 385/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=17 update= 321 episodes= 410/500 recent_return= -200.00
+PPO CliffWalking-v1  seed=17 update= 341 episodes= 436/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=17 update= 361 episodes= 462/500 recent_return= -200.00
+PPO CliffWalking-v1  seed=17 update= 381 episodes= 487/500 recent_return= -219.80
+PPO CliffWalking-v1  seed=27 update=   1 episodes=   1/500 recent_return=-2081.00
+PPO CliffWalking-v1  seed=27 update=  21 episodes=  27/500 recent_return= -996.15
+PPO CliffWalking-v1  seed=27 update=  41 episodes=  52/500 recent_return= -244.55
+PPO CliffWalking-v1  seed=27 update=  61 episodes=  78/500 recent_return= -234.65
+PPO CliffWalking-v1  seed=27 update=  81 episodes= 104/500 recent_return= -214.85
+PPO CliffWalking-v1  seed=27 update= 101 episodes= 129/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 121 episodes= 155/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=27 update= 141 episodes= 180/500 recent_return= -219.80
+PPO CliffWalking-v1  seed=27 update= 161 episodes= 206/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 181 episodes= 232/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 201 episodes= 257/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=27 update= 221 episodes= 283/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 241 episodes= 308/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=27 update= 261 episodes= 334/500 recent_return= -204.95
+PPO CliffWalking-v1  seed=27 update= 281 episodes= 360/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 301 episodes= 385/500 recent_return= -219.80
+PPO CliffWalking-v1  seed=27 update= 321 episodes= 411/500 recent_return= -214.85
+PPO CliffWalking-v1  seed=27 update= 341 episodes= 436/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 361 episodes= 462/500 recent_return= -209.90
+PPO CliffWalking-v1  seed=27 update= 381 episodes= 488/500 recent_return= -204.95
+
+Training time: 1.3 minutes on cpu
+
+Final 100-episode return (mean ± SD across seeds)
+CliffWalking-v1  REINFORCE                -200.00 ± 0.00
+CliffWalking-v1  REINFORCE + baseline     -200.00 ± 0.00
+CliffWalking-v1  Actor-Critic             -200.00 ± 0.00
+CliffWalking-v1  PPO                      -207.26 ± 1.51
+EXIT=0

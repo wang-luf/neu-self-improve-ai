@@ -1,0 +1,77 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.16it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.13it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.28it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.40it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.32it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+<training-workspace>/part3/.venv/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+{
+ "tag": "step0",
+ "seconds": 755.9,
+ "mean_reward": -0.7852239663430259,
+ "format_ok": 0.2857142857142857,
+ "CliffWalking-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "Taxi-v4": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "CartPole-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "MountainCar-v0": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "Acrobot-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "FrozenLake8x8-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ }
+}
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+{"step": 1, "task_reward_mean": -0.5916349291801453, "task_reward_std": 0.3701578974723816, "format_ok": 0.59375, "closed": 0.5625, "mean_response_tokens": 821.96875, "kl_to_ref": 0.0, "seconds_generate": 68.4, "seconds_env": 7.6, "seconds_total": 97.8, "tasks": ["train/01577", "train/01722", "train/00165", "train/01060", "train/01990", "train/01658", "train/01242", "train/01952"], "policy_loss": 0.0009575930598657578, "value_loss": 0.017801773763494566, "clip_frac": 0.004371785093098879, "approx_kl": -1.3724840982831665e-05, "entropy": 0.3537635300308466, "grad_norm": 10.532106772065163}
+{
+ "tag": "step1",
+ "seconds": 489.7,
+ "mean_reward": -0.7071535595510455,
+ "format_ok": 0.34285714285714286,
+ "CliffWalking-v1": {
+  "mean_return": -2045.63,
+  "reward": -0.24527388713634773
+ },
+ "Taxi-v4": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "CartPole-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "MountainCar-v0": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "Acrobot-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ },
+ "FrozenLake8x8-v1": {
+  "mean_return": null,
+  "reward": -1.0
+ }
+}
+EXIT=0

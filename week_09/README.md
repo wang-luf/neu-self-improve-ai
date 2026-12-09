@@ -164,7 +164,6 @@ Machine-specific workspace paths were normalized in retained text logs. Full
 raw console captures were omitted; compact training logs, reward traces,
 scoring logs, evaluation outputs, and the adapter are included.
 
-
 ## Part 2 — WebInstruct-verified
 
 Part 2 trains a task-specific Flow-GRPO LoRA planner on the 2025
@@ -184,3 +183,12 @@ the 77 MB adapter is in
 
 Planner differences are not statistically significant at 25 steps. See the
 report for scoring limitations and training constraints.
+
+## Part 3 — weight-space programming
+
+Part 3 includes the Experiment 5 comparison on the five Week 5/7 environments,
+FrozenLake as the sixth environment, a Qwen2.5-7B PPO+LoRA WSP trainer with a
+logged one-step run, CPU WeightCode/SCAN extra credit, and the required
+four-slide deck. Start with [the report](part3/README.md) and [the
+presentation](part3/slides/week09_part3_slides.pptx). Claude was used as a
+weight-programming proxy; the experiment did not run GPT-6 Astra.

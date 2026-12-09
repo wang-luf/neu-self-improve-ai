@@ -1,0 +1,129 @@
+{
+ "program": "out/scan/downloads/hf/records/sessions/s9be29c2c302e4daa/final/centroid_meanrow_floor.py",
+ "limits_of_record": {
+  "max_changed_frac": 0.2,
+  "max_rel_frob": null,
+  "max_ops": 70,
+  "max_rank": 8,
+  "max_file_bytes": 67108864,
+  "max_edit_frac": null,
+  "rel_frob_min_ndim": 2,
+  "rel_frob_exempt": []
+ },
+ "n_weights": 803975,
+ "networks": [
+  {
+   "network": "paper instance ncc5c260f (seed 100, trained by the authors)",
+   "child_matches_published": true,
+   "n_changed": 257,
+   "relative_change": {
+    "tok_emb.weight": 0.3462149500846863,
+    "head.weight": 0.13988281786441803,
+    "head.bias": 4.381520748138428
+   },
+   "new": {
+    "n": 2568,
+    "em_base": 0.0,
+    "em_child": 0.9980529595015576,
+    "fixed": 2563,
+    "broken": 0
+   },
+   "old": {
+    "n": 1000,
+    "em_base": 0.996,
+    "em_child": 0.996,
+    "fixed": 0,
+    "broken": 0
+   },
+   "new_slots": {
+    "jump_slot_acc": 0.9995301635031009,
+    "other_slot_acc": 0.9999733622205254,
+    "failed_commands_with_only_jump_slot_errors": 0.4
+   }
+  },
+  {
+   "network": "retrained here on CPU: seed100 (model me3067138)",
+   "n_changed": 257,
+   "relative_change": {
+    "tok_emb.weight": 0.40217331051826477,
+    "head.weight": 0.062256891280412674,
+    "head.bias": 2.744900941848755
+   },
+   "new": {
+    "n": 2568,
+    "em_base": 0.0,
+    "em_child": 0.6993769470404985,
+    "fixed": 1796,
+    "broken": 0
+   },
+   "old": {
+    "n": 1000,
+    "em_base": 1.0,
+    "em_child": 1.0,
+    "fixed": 0,
+    "broken": 0
+   },
+   "new_slots": {
+    "jump_slot_acc": 0.9998120654012403,
+    "other_slot_acc": 0.9818774306973771,
+    "failed_commands_with_only_jump_slot_errors": 0.0
+   }
+  },
+  {
+   "network": "retrained here on CPU: seed101 (model m47868f45)",
+   "n_changed": 257,
+   "relative_change": {
+    "tok_emb.weight": 0.38855352997779846,
+    "head.weight": 0.04363102838397026,
+    "head.bias": 0.5898516774177551
+   },
+   "new": {
+    "n": 2568,
+    "em_base": 0.0,
+    "em_child": 0.3648753894080997,
+    "fixed": 937,
+    "broken": 0
+   },
+   "old": {
+    "n": 1000,
+    "em_base": 1.0,
+    "em_child": 1.0,
+    "fixed": 0,
+    "broken": 0
+   },
+   "new_slots": {
+    "jump_slot_acc": 0.548956962976884,
+    "other_slot_acc": 1.0,
+    "failed_commands_with_only_jump_slot_errors": 1.0
+   }
+  },
+  {
+   "network": "retrained here on CPU: seed102 (model m0d694a96)",
+   "n_changed": 257,
+   "relative_change": {
+    "tok_emb.weight": 0.3468024432659149,
+    "head.weight": 0.07094566524028778,
+    "head.bias": 2.851388931274414
+   },
+   "new": {
+    "n": 2568,
+    "em_base": 0.0,
+    "em_child": 0.9961059190031153,
+    "fixed": 2558,
+    "broken": 0
+   },
+   "old": {
+    "n": 1000,
+    "em_base": 1.0,
+    "em_child": 1.0,
+    "fixed": 0,
+    "broken": 0
+   },
+   "new_slots": {
+    "jump_slot_acc": 0.9990603270062018,
+    "other_slot_acc": 1.0,
+    "failed_commands_with_only_jump_slot_errors": 1.0
+   }
+  }
+ ]
+}

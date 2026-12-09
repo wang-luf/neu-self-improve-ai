@@ -1,0 +1,41 @@
+
+CartPole-v1 — PPO: 500 episodes × 3 seeds
+PPO CartPole-v1      seed= 7 update=   1 episodes=  12/500 recent_return=   20.58
+PPO CartPole-v1      seed= 7 update=  21 episodes= 187/500 recent_return=   50.35
+PPO CartPole-v1      seed= 7 update=  41 episodes= 243/500 recent_return=  133.30
+PPO CartPole-v1      seed= 7 update=  61 episodes= 278/500 recent_return=  138.30
+PPO CartPole-v1      seed= 7 update=  81 episodes= 310/500 recent_return=  172.00
+PPO CartPole-v1      seed= 7 update= 101 episodes= 340/500 recent_return=  164.10
+PPO CartPole-v1      seed= 7 update= 121 episodes= 374/500 recent_return=  160.35
+PPO CartPole-v1      seed= 7 update= 141 episodes= 405/500 recent_return=  169.85
+PPO CartPole-v1      seed= 7 update= 161 episodes= 435/500 recent_return=  170.40
+PPO CartPole-v1      seed= 7 update= 181 episodes= 464/500 recent_return=  178.75
+PPO CartPole-v1      seed= 7 update= 201 episodes= 492/500 recent_return=  178.70
+PPO CartPole-v1      seed=17 update=   1 episodes=  12/500 recent_return=   20.17
+PPO CartPole-v1      seed=17 update=  21 episodes= 197/500 recent_return=   39.45
+PPO CartPole-v1      seed=17 update=  41 episodes= 268/500 recent_return=   87.70
+PPO CartPole-v1      seed=17 update=  61 episodes= 313/500 recent_return=  105.10
+PPO CartPole-v1      seed=17 update=  81 episodes= 361/500 recent_return=  115.70
+PPO CartPole-v1      seed=17 update= 101 episodes= 405/500 recent_return=  125.50
+PPO CartPole-v1      seed=17 update= 121 episodes= 444/500 recent_return=  131.45
+PPO CartPole-v1      seed=17 update= 141 episodes= 480/500 recent_return=  149.10
+PPO CartPole-v1      seed=27 update=   1 episodes=  10/500 recent_return=   24.00
+PPO CartPole-v1      seed=27 update=  21 episodes= 176/500 recent_return=   42.30
+PPO CartPole-v1      seed=27 update=  41 episodes= 226/500 recent_return=  104.60
+PPO CartPole-v1      seed=27 update=  61 episodes= 262/500 recent_return=  150.15
+PPO CartPole-v1      seed=27 update=  81 episodes= 294/500 recent_return=  158.25
+PPO CartPole-v1      seed=27 update= 101 episodes= 334/500 recent_return=  136.60
+PPO CartPole-v1      seed=27 update= 121 episodes= 367/500 recent_return=  151.00
+PPO CartPole-v1      seed=27 update= 141 episodes= 396/500 recent_return=  177.50
+PPO CartPole-v1      seed=27 update= 161 episodes= 426/500 recent_return=  175.80
+PPO CartPole-v1      seed=27 update= 181 episodes= 455/500 recent_return=  172.20
+PPO CartPole-v1      seed=27 update= 201 episodes= 484/500 recent_return=  176.10
+
+Training time: 0.7 minutes on cpu
+
+Final 100-episode return (mean ± SD across seeds)
+CartPole-v1      REINFORCE                 129.75 ± 61.75
+CartPole-v1      REINFORCE + baseline       39.06 ± 51.03
+CartPole-v1      Actor-Critic               24.62 ± 3.84
+CartPole-v1      PPO                       164.35 ± 21.27
+EXIT=0

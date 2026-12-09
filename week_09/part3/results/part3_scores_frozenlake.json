@@ -1,0 +1,50 @@
+[
+ {
+  "env": "FrozenLake8x8-v1",
+  "policy": "PPO seed 7",
+  "checkpoint": "checkpoints/ppo/FrozenLake8x8-v1_seed7.pt",
+  "episodes": 1000,
+  "mean_return": 0.846,
+  "std_return": 0.3609487498246808,
+  "min_return": 0.0,
+  "max_return": 1.0,
+  "terminated_fraction": 0.908,
+  "mean_length": 101.868
+ },
+ {
+  "env": "FrozenLake8x8-v1",
+  "policy": "PPO seed 17",
+  "checkpoint": "checkpoints/ppo/FrozenLake8x8-v1_seed17.pt",
+  "episodes": 1000,
+  "mean_return": 0.843,
+  "std_return": 0.3638007696528417,
+  "min_return": 0.0,
+  "max_return": 1.0,
+  "terminated_fraction": 0.91,
+  "mean_length": 99.033
+ },
+ {
+  "env": "FrozenLake8x8-v1",
+  "policy": "PPO seed 27",
+  "checkpoint": "checkpoints/ppo/FrozenLake8x8-v1_seed27.pt",
+  "episodes": 1000,
+  "mean_return": 0.854,
+  "std_return": 0.3531062163145815,
+  "min_return": 0.0,
+  "max_return": 1.0,
+  "terminated_fraction": 0.913,
+  "mean_length": 98.924
+ },
+ {
+  "env": "FrozenLake8x8-v1",
+  "policy": "Weight-space program (Claude)",
+  "checkpoint": "checkpoints/wsp/FrozenLake8x8-v1.pt",
+  "episodes": 1000,
+  "mean_return": 0.095,
+  "std_return": 0.293214938227915,
+  "min_return": 0.0,
+  "max_return": 1.0,
+  "terminated_fraction": 0.998,
+  "mean_length": 38.803
+ }
+]

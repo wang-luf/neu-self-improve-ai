@@ -1,0 +1,2 @@
+{"condition": "addprim_jump", "seed": 101, "size_step": 0, "d_model": 128, "n_layers": 4, "role": "base", "old_vselect_em": 0.997, "model_id": "m47868f45", "steps": 36800, "wall_time_s": 2888.9}
+EXIT=0

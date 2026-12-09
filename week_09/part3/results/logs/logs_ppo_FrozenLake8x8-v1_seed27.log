@@ -1,0 +1,372 @@
+
+FrozenLake8x8-v1 — PPO: 20000 episodes × 1 seeds
+PPO FrozenLake8x8-v1 seed=27 update=   1 episodes=   7/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update=  21 episodes= 167/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update=  41 episodes= 333/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update=  61 episodes= 497/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update=  81 episodes= 650/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 101 episodes= 790/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 121 episodes= 934/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 141 episodes=1083/20000 recent_return=    0.05
+PPO FrozenLake8x8-v1 seed=27 update= 161 episodes=1233/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 181 episodes=1371/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 201 episodes=1476/20000 recent_return=    0.00
+PPO FrozenLake8x8-v1 seed=27 update= 221 episodes=1587/20000 recent_return=    0.05
+PPO FrozenLake8x8-v1 seed=27 update= 241 episodes=1687/20000 recent_return=    0.15
+PPO FrozenLake8x8-v1 seed=27 update= 261 episodes=1777/20000 recent_return=    0.25
+PPO FrozenLake8x8-v1 seed=27 update= 281 episodes=1876/20000 recent_return=    0.10
+PPO FrozenLake8x8-v1 seed=27 update= 301 episodes=1957/20000 recent_return=    0.55
+PPO FrozenLake8x8-v1 seed=27 update= 321 episodes=2017/20000 recent_return=    0.50
+PPO FrozenLake8x8-v1 seed=27 update= 341 episodes=2086/20000 recent_return=    0.60
+PPO FrozenLake8x8-v1 seed=27 update= 361 episodes=2145/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 381 episodes=2202/20000 recent_return=    0.55
+PPO FrozenLake8x8-v1 seed=27 update= 401 episodes=2256/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 421 episodes=2324/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 441 episodes=2384/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 461 episodes=2443/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 481 episodes=2499/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 501 episodes=2554/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 521 episodes=2605/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 541 episodes=2657/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update= 561 episodes=2717/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update= 581 episodes=2763/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update= 601 episodes=2815/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update= 621 episodes=2864/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 641 episodes=2909/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 661 episodes=2966/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 681 episodes=3021/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 701 episodes=3079/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update= 721 episodes=3127/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 741 episodes=3179/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update= 761 episodes=3225/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update= 781 episodes=3273/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update= 801 episodes=3326/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update= 821 episodes=3373/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 841 episodes=3424/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 861 episodes=3478/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update= 881 episodes=3527/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update= 901 episodes=3572/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 921 episodes=3618/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update= 941 episodes=3668/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update= 961 episodes=3714/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update= 981 episodes=3770/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=1001 episodes=3822/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1021 episodes=3873/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1041 episodes=3925/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1061 episodes=3978/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1081 episodes=4030/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1101 episodes=4079/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1121 episodes=4129/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1141 episodes=4174/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=1161 episodes=4229/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1181 episodes=4286/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1201 episodes=4337/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=1221 episodes=4396/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1241 episodes=4454/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1261 episodes=4506/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1281 episodes=4558/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1301 episodes=4612/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1321 episodes=4666/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1341 episodes=4716/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1361 episodes=4768/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1381 episodes=4818/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1401 episodes=4873/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1421 episodes=4925/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1441 episodes=4969/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1461 episodes=5026/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1481 episodes=5073/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1501 episodes=5118/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1521 episodes=5165/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1541 episodes=5215/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1561 episodes=5268/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1581 episodes=5324/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=1601 episodes=5380/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1621 episodes=5427/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=1641 episodes=5484/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1661 episodes=5535/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1681 episodes=5585/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1701 episodes=5641/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1721 episodes=5689/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1741 episodes=5750/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1761 episodes=5804/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1781 episodes=5862/20000 recent_return=    0.55
+PPO FrozenLake8x8-v1 seed=27 update=1801 episodes=5915/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1821 episodes=5974/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1841 episodes=6023/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1861 episodes=6081/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=1881 episodes=6131/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=1901 episodes=6177/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1921 episodes=6225/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=1941 episodes=6272/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=1961 episodes=6317/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=1981 episodes=6365/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2001 episodes=6420/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2021 episodes=6469/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=2041 episodes=6520/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2061 episodes=6566/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2081 episodes=6622/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2101 episodes=6668/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2121 episodes=6723/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2141 episodes=6780/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2161 episodes=6836/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2181 episodes=6879/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2201 episodes=6929/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2221 episodes=6983/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2241 episodes=7034/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2261 episodes=7076/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2281 episodes=7124/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2301 episodes=7170/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2321 episodes=7220/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2341 episodes=7269/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2361 episodes=7316/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2381 episodes=7360/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2401 episodes=7409/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2421 episodes=7458/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2441 episodes=7505/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=2461 episodes=7551/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2481 episodes=7602/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2501 episodes=7656/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2521 episodes=7710/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2541 episodes=7768/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2561 episodes=7815/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=2581 episodes=7860/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2601 episodes=7915/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2621 episodes=7969/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2641 episodes=8015/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2661 episodes=8067/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2681 episodes=8124/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=2701 episodes=8180/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2721 episodes=8237/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2741 episodes=8287/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2761 episodes=8337/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2781 episodes=8389/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=2801 episodes=8445/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2821 episodes=8494/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2841 episodes=8538/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=2861 episodes=8588/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=2881 episodes=8645/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2901 episodes=8704/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2921 episodes=8757/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=2941 episodes=8807/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=2961 episodes=8864/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=2981 episodes=8915/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3001 episodes=8964/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=3021 episodes=9023/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3041 episodes=9073/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3061 episodes=9122/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3081 episodes=9175/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3101 episodes=9229/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=3121 episodes=9283/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3141 episodes=9332/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3161 episodes=9374/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3181 episodes=9422/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3201 episodes=9470/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3221 episodes=9518/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3241 episodes=9568/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3261 episodes=9613/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3281 episodes=9657/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3301 episodes=9705/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3321 episodes=9757/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3341 episodes=9804/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=3361 episodes=9855/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3381 episodes=9900/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3401 episodes=9945/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3421 episodes=9992/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3441 episodes=10043/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3461 episodes=10096/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=3481 episodes=10160/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3501 episodes=10212/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3521 episodes=10265/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3541 episodes=10314/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3561 episodes=10360/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=3581 episodes=10415/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3601 episodes=10464/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3621 episodes=10514/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3641 episodes=10573/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3661 episodes=10627/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3681 episodes=10677/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3701 episodes=10735/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3721 episodes=10798/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=3741 episodes=10849/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3761 episodes=10906/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=3781 episodes=10963/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=3801 episodes=11011/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3821 episodes=11069/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=3841 episodes=11116/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3861 episodes=11173/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3881 episodes=11227/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3901 episodes=11277/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=3921 episodes=11330/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=3941 episodes=11382/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=3961 episodes=11430/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=3981 episodes=11493/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=4001 episodes=11548/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4021 episodes=11604/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4041 episodes=11661/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4061 episodes=11714/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4081 episodes=11770/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4101 episodes=11824/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4121 episodes=11879/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4141 episodes=11928/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4161 episodes=11985/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=4181 episodes=12038/20000 recent_return=    0.60
+PPO FrozenLake8x8-v1 seed=27 update=4201 episodes=12092/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=4221 episodes=12147/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4241 episodes=12201/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4261 episodes=12263/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4281 episodes=12311/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4301 episodes=12368/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=4321 episodes=12420/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=4341 episodes=12471/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4361 episodes=12524/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4381 episodes=12587/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4401 episodes=12638/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4421 episodes=12690/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4441 episodes=12739/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=4461 episodes=12791/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4481 episodes=12846/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4501 episodes=12892/20000 recent_return=    0.60
+PPO FrozenLake8x8-v1 seed=27 update=4521 episodes=12940/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4541 episodes=12997/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4561 episodes=13052/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4581 episodes=13104/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4601 episodes=13159/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4621 episodes=13209/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=4641 episodes=13261/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4661 episodes=13311/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=4681 episodes=13366/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=4701 episodes=13416/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4721 episodes=13471/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4741 episodes=13517/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4761 episodes=13570/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4781 episodes=13616/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4801 episodes=13667/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=4821 episodes=13711/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=4841 episodes=13750/20000 recent_return=    0.60
+PPO FrozenLake8x8-v1 seed=27 update=4861 episodes=13798/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=4881 episodes=13846/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=4901 episodes=13896/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4921 episodes=13951/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=4941 episodes=14004/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=4961 episodes=14058/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=4981 episodes=14109/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5001 episodes=14164/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5021 episodes=14217/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5041 episodes=14270/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5061 episodes=14319/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5081 episodes=14369/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=5101 episodes=14423/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5121 episodes=14475/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5141 episodes=14529/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5161 episodes=14581/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5181 episodes=14625/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5201 episodes=14682/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5221 episodes=14731/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5241 episodes=14783/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5261 episodes=14831/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5281 episodes=14880/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5301 episodes=14931/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=5321 episodes=14983/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5341 episodes=15037/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5361 episodes=15089/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5381 episodes=15135/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5401 episodes=15185/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5421 episodes=15229/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5441 episodes=15281/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5461 episodes=15330/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5481 episodes=15382/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5501 episodes=15428/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5521 episodes=15486/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=5541 episodes=15536/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5561 episodes=15582/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5581 episodes=15633/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5601 episodes=15683/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5621 episodes=15731/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=5641 episodes=15779/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5661 episodes=15826/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=5681 episodes=15875/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=5701 episodes=15933/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5721 episodes=15982/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5741 episodes=16032/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5761 episodes=16084/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=5781 episodes=16133/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5801 episodes=16199/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5821 episodes=16252/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5841 episodes=16303/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=5861 episodes=16348/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5881 episodes=16400/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=5901 episodes=16450/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=5921 episodes=16496/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=5941 episodes=16540/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=5961 episodes=16595/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=5981 episodes=16644/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6001 episodes=16695/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=6021 episodes=16744/20000 recent_return=    0.65
+PPO FrozenLake8x8-v1 seed=27 update=6041 episodes=16795/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=6061 episodes=16837/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6081 episodes=16887/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6101 episodes=16940/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6121 episodes=16985/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=6141 episodes=17037/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=6161 episodes=17086/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6181 episodes=17137/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6201 episodes=17189/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6221 episodes=17233/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=6241 episodes=17283/20000 recent_return=    0.60
+PPO FrozenLake8x8-v1 seed=27 update=6261 episodes=17340/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6281 episodes=17395/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6301 episodes=17439/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6321 episodes=17497/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6341 episodes=17544/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=6361 episodes=17590/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6381 episodes=17641/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6401 episodes=17690/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=6421 episodes=17740/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=6441 episodes=17788/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6461 episodes=17839/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6481 episodes=17886/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6501 episodes=17932/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6521 episodes=17983/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6541 episodes=18040/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=6561 episodes=18094/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6581 episodes=18142/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=6601 episodes=18199/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6621 episodes=18253/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6641 episodes=18302/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6661 episodes=18358/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=6681 episodes=18411/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6701 episodes=18461/20000 recent_return=    0.70
+PPO FrozenLake8x8-v1 seed=27 update=6721 episodes=18518/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=6741 episodes=18570/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6761 episodes=18618/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6781 episodes=18671/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=6801 episodes=18722/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6821 episodes=18773/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6841 episodes=18828/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=6861 episodes=18884/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6881 episodes=18934/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=6901 episodes=18987/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=6921 episodes=19039/20000 recent_return=    0.80
+PPO FrozenLake8x8-v1 seed=27 update=6941 episodes=19090/20000 recent_return=    1.00
+PPO FrozenLake8x8-v1 seed=27 update=6961 episodes=19149/20000 recent_return=    0.85
+PPO FrozenLake8x8-v1 seed=27 update=6981 episodes=19202/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7001 episodes=19260/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7021 episodes=19317/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7041 episodes=19374/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=7061 episodes=19429/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=7081 episodes=19485/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7101 episodes=19539/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=7121 episodes=19590/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7141 episodes=19639/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7161 episodes=19694/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7181 episodes=19747/20000 recent_return=    0.75
+PPO FrozenLake8x8-v1 seed=27 update=7201 episodes=19805/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=7221 episodes=19870/20000 recent_return=    0.90
+PPO FrozenLake8x8-v1 seed=27 update=7241 episodes=19921/20000 recent_return=    0.95
+PPO FrozenLake8x8-v1 seed=27 update=7261 episodes=19974/20000 recent_return=    1.00
+
+Training time: 7.5 minutes on cpu
+
+Final 100-episode return (mean ± SD across seeds)
+FrozenLake8x8-v1 PPO                         0.89 ± 0.00
+EXIT=0
