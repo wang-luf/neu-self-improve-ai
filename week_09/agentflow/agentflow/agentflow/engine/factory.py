@@ -129,7 +129,8 @@ def create_llm_engine(model_string: str, use_cache: bool = False, is_multimodal:
         model_string = model_string.replace("vllm-", "")
         config = {
             "model_string": model_string,
-            "base_url": kwargs.get("base_url", "http://localhost:8000/v1"), # TODO: check the RL training initialized port and name
+            # assignment: VLLM_BASE_URL lets an evaluation use its own fixed-module server (default unchanged)
+            "base_url": kwargs.get("base_url", os.environ.get("VLLM_BASE_URL", "http://localhost:8000/v1")), # TODO: check the RL training initialized port and name
             "use_cache": use_cache,
             "is_multimodal": is_multimodal,
             "temperature": kwargs.get("temperature", 0.7),

@@ -1,0 +1,492 @@
++ cd <training-workspace>/repo/week_09/agentflow
++ source .venv/bin/activate
+++ '[' -n x ']'
+++ '[' .venv/bin/activate = <training-workspace>/p2_final_eval.sh ']'
+++ '[' false = true ']'
+++ deactivate nondestructive
+++ unset -f pydoc
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ hash -r
+++ '[' -z '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=<training-workspace>/repo/week_09/agentflow/.venv
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV
+++ '[' false = true ']'
+++ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=<training-workspace>/repo/week_09/agentflow/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' x '!=' x ']'
++++ basename <training-workspace>/repo/week_09/agentflow/.venv
+++ VIRTUAL_ENV_PROMPT=.venv
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(.venv) '
+++ export PS1
+++ alias pydoc
+++ true
+++ hash -r
++ source <training-workspace>/b200_env.sh
+++ export HF_HOME=<training-workspace>/hf HF_HUB_OFFLINE=1
+++ HF_HOME=<training-workspace>/hf
+++ HF_HUB_OFFLINE=1
+++ export VLLM_USE_V1=1
+++ VLLM_USE_V1=1
+++ export JUDGE_BASE_URL=http://localhost:8000/v1
+++ JUDGE_BASE_URL=http://localhost:8000/v1
+++ export WIKI_RETRIEVER_URL=http://127.0.0.1:8002/retrieve
+++ WIKI_RETRIEVER_URL=http://127.0.0.1:8002/retrieve
++ P1=<training-workspace>/repo/week_09/results/flowgrpo-step25/lora_adapter
++ P2DIR=<training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ sleep 60
++ grep -q '^EXIT=' <training-workspace>/logs/p2_trainer.log
++ date -u '+training finished %FT%TZ'
+training finished 2026-12-09T04:43:11Z
+++ sort -V
+++ ls -d checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_10 checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_15 checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_20 checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25 checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_5
+++ tail -1
++ CKPT=checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25/actor
++ echo 'exporting checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25/actor'
+exporting checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25/actor
++ python -m verl.model_merger merge --backend fsdp --local_dir checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25/actor --target_dir <training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25 --use_cpu_initialization
++ cp checkpoints/week9-agentflow/week9-part2-webinstruct-lora/global_step_25/actor/lora_adapter/adapter_config.json <training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter/adapter_config.json
++ find <training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25 -maxdepth 1 -type f -delete
++ ls -la <training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter
+total 78912
+drwxrwxr-x 2 workspace-user workspace-user     4096 Dec  9 04:43 .
+drwxrwxr-x 3 workspace-user workspace-user     4096 Dec  9 04:44 ..
+-rw-rw-r-- 1 workspace-user workspace-user     1388 Dec  9 04:44 adapter_config.json
+-rw------- 1 workspace-user workspace-user 80792848 Dec  9 04:43 adapter_model.safetensors
++ tmux kill-session -t watchdog
++ tmux kill-session -t p2-rollout
++ tmux kill-session -t p2-trainer
+can't find session: p2-trainer
++ tmux kill-session -t qwen
++ tmux kill-session -t verifier
++ tmux kill-session -t eval-planner
++ sleep 20
+++ nvidia-smi --query-compute-apps=pid,process_name --format=csv,noheader
+++ awk '-F, ' '/ray::/ {print $1}'
++ sleep 10
++ nvidia-smi --query-gpu=index,memory.used --format=csv,noheader
+0, 0 MiB
+1, 0 MiB
+2, 0 MiB
+3, 63078 MiB
+4, 165820 MiB
+5, 0 MiB
+6, 165820 MiB
+7, 0 MiB
++ LORA='--enable-lora --max-lora-rank 16 --lora-modules week9-part1=<training-workspace>/repo/week_09/results/flowgrpo-step25/lora_adapter week9-part2=<training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter'
++ tmux new -d -s planner-a 'CUDA_VISIBLE_DEVICES=2 vllm serve Qwen/Qwen2.5-7B-Instruct --host :: --port 8001 --enable-lora --max-lora-rank 16 --lora-modules week9-part1=<training-workspace>/repo/week_09/results/flowgrpo-step25/lora_adapter week9-part2=<training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter >> ~/logs/eval_planner.log 2>&1'
++ tmux new -d -s planner-b 'CUDA_VISIBLE_DEVICES=0 vllm serve Qwen/Qwen2.5-7B-Instruct --host :: --port 8003 --enable-lora --max-lora-rank 16 --lora-modules week9-part1=<training-workspace>/repo/week_09/results/flowgrpo-step25/lora_adapter week9-part2=<training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter >> ~/logs/eval_planner_b.log 2>&1'
++ tmux new -d -s planner-c 'CUDA_VISIBLE_DEVICES=7 vllm serve Qwen/Qwen2.5-7B-Instruct --host :: --port 8004 --enable-lora --max-lora-rank 16 --lora-modules week9-part1=<training-workspace>/repo/week_09/results/flowgrpo-step25/lora_adapter week9-part2=<training-workspace>/repo/week_09/part2/flowgrpo-webinstruct-step25/lora_adapter >> ~/logs/eval_planner_c.log 2>&1'
++ tmux new -d -s fixed-b 'CUDA_VISIBLE_DEVICES=5 vllm serve Qwen/Qwen2.5-7B-Instruct --host :: --port 8012 --enable-lora --max-lora-rank 16 >> ~/logs/eval_fixed_b.log 2>&1'
++ tmux new -d -s fixed-c 'CUDA_VISIBLE_DEVICES=1 vllm serve Qwen/Qwen2.5-7B-Instruct --host :: --port 8013 --enable-lora --max-lora-rank 16 >> ~/logs/eval_fixed_c.log 2>&1'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ grep -q 'qwen:8001=\[OK\]'
++ bash <training-workspace>/b200_health.sh 8001
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ sleep 10
++ bash <training-workspace>/b200_health.sh 8001
++ grep -q 'qwen:8001=\[OK\]'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8003
++ grep -q 'qwen:8003=\[OK\]'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8004
++ grep -q 'qwen:8004=\[OK\]'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8010
++ grep -q 'qwen:8010=\[OK\]'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8012
++ grep -q 'qwen:8012=\[OK\]'
++ for port in 8001 8003 8004 8010 8012 8013
++ bash <training-workspace>/b200_health.sh 8013
++ grep -q 'qwen:8013=\[OK\]'
++ for port in 8001 8003 8004
++ curl -s localhost:8001/v1/models
++ python -c 'import json,sys; print([m['\''id'\''] for m in json.load(sys.stdin)['\''data'\'']])'
+['Qwen/Qwen2.5-7B-Instruct', 'week9-part1', 'week9-part2']
++ for port in 8001 8003 8004
++ curl -s localhost:8003/v1/models
++ python -c 'import json,sys; print([m['\''id'\''] for m in json.load(sys.stdin)['\''data'\'']])'
+['Qwen/Qwen2.5-7B-Instruct', 'week9-part1', 'week9-part2']
++ for port in 8001 8003 8004
++ curl -s localhost:8004/v1/models
++ python -c 'import json,sys; print([m['\''id'\''] for m in json.load(sys.stdin)['\''data'\'']])'
+['Qwen/Qwen2.5-7B-Instruct', 'week9-part1', 'week9-part2']
++ date -u '+part2 eval start %FT%TZ'
+part2 eval start 2026-12-09T04:47:06Z
++ run_slice 8001 8010 0 334
++ VLLM_BASE_URL=http://localhost:8010/v1
++ JUDGE_BASE_URL=http://localhost:8011/v1
++ TASK=webinstruct
++ LABEL=AgentFlow-part2-step25
++ MODEL_NAME=week9-part2
++ BASE_URL=http://localhost:8001/v1
++ PARALLEL=16
++ START=0
++ END=334
++ SKIP_SCORING=1
++ bash test/bamboogle/run_assignment.sh
++ wait
++ run_slice 8003 8012 334 667
++ run_slice 8004 8013 667 1000
++ VLLM_BASE_URL=http://localhost:8012/v1
++ JUDGE_BASE_URL=http://localhost:8011/v1
++ TASK=webinstruct
++ LABEL=AgentFlow-part2-step25
++ MODEL_NAME=week9-part2
++ BASE_URL=http://localhost:8003/v1
++ PARALLEL=16
++ START=334
++ END=667
++ SKIP_SCORING=1
++ bash test/bamboogle/run_assignment.sh
++ VLLM_BASE_URL=http://localhost:8013/v1
++ JUDGE_BASE_URL=http://localhost:8011/v1
++ TASK=webinstruct
++ LABEL=AgentFlow-part2-step25
++ MODEL_NAME=week9-part2
++ BASE_URL=http://localhost:8004/v1
++ PARALLEL=16
++ START=667
++ END=1000
++ SKIP_SCORING=1
++ bash test/bamboogle/run_assignment.sh
++ date -u '+part2 eval end %FT%TZ'
+part2 eval end 2026-12-09T05:02:09Z
++ ls test/webinstruct/results/AgentFlow-part2-step25
++ grep -c output_
+1000
++ bash <training-workspace>/score.sh AgentFlow-part2-step25
++ grep -o -E 'Accuracy: [0-9.]+% \([0-9/]+\)|JUDGE_FAILURES=[0-9]+' <training-workspace>/logs/score_AgentFlow-part2-step25.log
+Accuracy: 16.6% (166/1000)
+JUDGE_FAILURES=23
++ tmux kill-session -t planner-c
++ sleep 15
++ tmux new -d -s verifier 'CUDA_VISIBLE_DEVICES=7 vllm serve TIGER-Lab/general-verifier --host :: --port 8020 >> ~/logs/verifier.log 2>&1'
++ curl -s -o /dev/null localhost:8020/v1/models
++ sleep 10
++ curl -s -o /dev/null localhost:8020/v1/models
++ sleep 10
++ curl -s -o /dev/null localhost:8020/v1/models
++ sleep 10
++ curl -s -o /dev/null localhost:8020/v1/models
++ sleep 10
++ curl -s -o /dev/null localhost:8020/v1/models
++ cd test
++ python score_general_verifier.py webinstruct/data/data.json webinstruct/results/AgentFlow-part2-step25
+AgentFlow-part2-step25: 321/1000 = 32.1% (no decision: 22)
++ date -u '+ALL DONE %FT%TZ'
+ALL DONE 2026-12-09T05:06:46Z

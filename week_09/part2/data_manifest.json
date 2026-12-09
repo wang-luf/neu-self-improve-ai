@@ -1,0 +1,53 @@
+{
+  "dataset": "TIGER-Lab/WebInstruct-verified",
+  "train_split_rows": 228736,
+  "train_rows_removed_as_test_duplicates": 56,
+  "train_rows": 512,
+  "val_rows": 64,
+  "test_rows": 1000,
+  "seed": 42,
+  "train_answer_types": {
+    "Float": 157,
+    "Expression": 113,
+    "Multiple Choice": 59,
+    "Integer": 46,
+    "String": 42,
+    "Boolean": 28,
+    "Percentage": 19,
+    "List": 18,
+    "Fraction": 16,
+    "Matrix": 9,
+    "Other": 5
+  },
+  "test_answer_types": {
+    "Float": 276,
+    "Expression": 216,
+    "Multiple Choice": 132,
+    "Integer": 88,
+    "String": 71,
+    "Boolean": 61,
+    "List": 53,
+    "Percentage": 38,
+    "Fraction": 30,
+    "Matrix": 24,
+    "Other": 11
+  },
+  "test_categories": {
+    "Mathematics": 351,
+    "Physics": 246,
+    "Business": 102,
+    "Chemistry": 95,
+    "Finance": 62,
+    "Economics": 39,
+    "Other": 33,
+    "History": 22,
+    "Biology": 21,
+    "Psychology": 8,
+    "Health": 6,
+    "Computer Science": 5,
+    "Philosophy": 4,
+    "Other STEM": 3,
+    "Engineering": 2,
+    "Law": 1
+  }
+}

@@ -1,0 +1,31 @@
+## Per-category local-judge accuracy
+category          n             Qwen-direct          AgentFlow-base  AgentFlow-part1-step25  AgentFlow-part2-step25
+Mathematics     351                   0.174                   0.134                   0.131                   0.131
+Physics         246                   0.102                   0.187                   0.167                   0.163
+Business        102                   0.157                   0.157                   0.127                   0.147
+Chemistry        95                   0.168                   0.189                   0.126                   0.263
+Finance          62                   0.129                   0.194                   0.145                   0.145
+Economics        39                   0.256                   0.179                   0.205                   0.308
+Other            33                   0.303                   0.121                   0.212                   0.121
+History          22                   0.318                   0.182                   0.273                   0.136
+Biology          21                   0.143                   0.000                   0.190                   0.190
+ALL            1000                   0.165                   0.162                   0.152                   0.166
+AgentFlow-base vs Qwen-direct: gained 94, lost 97, net -3
+AgentFlow-part1-step25 vs AgentFlow-base: gained 85, lost 95, net -10
+AgentFlow-part2-step25 vs AgentFlow-part1-step25: gained 91, lost 77, net +14
+
+## Paired comparisons (exact McNemar)
+judge    AgentFlow-base vs Qwen-direct: +94 / -97 (net -3), McNemar p=0.885
+judge    AgentFlow-part1-step25 vs AgentFlow-base: +85 / -95 (net -10), McNemar p=0.502
+judge    AgentFlow-part2-step25 vs AgentFlow-base: +87 / -83 (net +4), McNemar p=0.818
+judge    AgentFlow-part2-step25 vs AgentFlow-part1-step25: +91 / -77 (net +14), McNemar p=0.316
+verifier AgentFlow-base vs Qwen-direct: +165 / -117 (net +48), McNemar p=0.005
+verifier AgentFlow-part1-step25 vs AgentFlow-base: +116 / -122 (net -6), McNemar p=0.746
+verifier AgentFlow-part2-step25 vs AgentFlow-base: +146 / -129 (net +17), McNemar p=0.335
+verifier AgentFlow-part2-step25 vs AgentFlow-part1-step25: +142 / -119 (net +23), McNemar p=0.173
+
+## Scorer agreement
+Qwen-direct                judge= 165 verifier= 256 both= 137 judge-only=  28 verifier-only= 119 agreement=85.3%
+AgentFlow-base             judge= 162 verifier= 304 both= 130 judge-only=  32 verifier-only= 174 agreement=79.4%
+AgentFlow-part1-step25     judge= 152 verifier= 298 both= 122 judge-only=  30 verifier-only= 176 agreement=79.4%
+AgentFlow-part2-step25     judge= 166 verifier= 321 both= 138 judge-only=  28 verifier-only= 183 agreement=78.9%

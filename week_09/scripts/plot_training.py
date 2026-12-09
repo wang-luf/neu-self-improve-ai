@@ -6,6 +6,7 @@ Writes OUT_DIR/training_metrics.csv and OUT_DIR/reward_curve.png.
 """
 
 import csv
+import os
 import re
 import sys
 from pathlib import Path
@@ -47,11 +48,12 @@ def main():
     smooth = [sum(reward[max(0, i - window + 1): i + 1]) / len(reward[max(0, i - window + 1): i + 1]) for i in range(len(reward))]
 
     fig, ax = plt.subplots(figsize=(7.5, 4.2))
-    ax.plot(steps, reward, color=GRAY, linewidth=1, marker="o", markersize=4, alpha=0.6, label="per step (4 prompts x 8 rollouts)")
+    ax.plot(steps, reward, color=GRAY, linewidth=1, marker="o", markersize=4, alpha=0.6, label=os.environ.get("PLOT_STEP_LABEL", "per step (4 prompts x 8 rollouts)"))
     ax.plot(steps, smooth, color=BLUE, linewidth=2, label=f"{window}-step moving average")
     ax.set_xlabel("Flow-GRPO step", color=GRAY)
     ax.set_ylabel("training reward (judge accuracy)", color=GRAY)
-    ax.set_title("Planner training reward, 256-row NQ + DeepMath subset", loc="left", color=TEXT, fontsize=11)
+    title = os.environ.get("PLOT_TITLE", "Planner training reward, 256-row NQ + DeepMath subset")
+    ax.set_title(title, loc="left", color=TEXT, fontsize=11)
     ax.grid(color=GRID, linewidth=0.8)
     ax.set_axisbelow(True)
     for side in ("top", "right"):

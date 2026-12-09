@@ -22,3 +22,21 @@ and [source provenance](week_09/SOURCE_PROVENANCE.md).
 
 The 25-step run did not show a measurable Flow-GRPO gain over the base
 planner; the report explains the reward trend and deviations from the paper.
+
+
+## Week 9 Final Project Part 2 — AgentFlow on WebInstruct-verified
+
+Part 2 includes a 25-step Flow-GRPO LoRA run, four 1,000-question evaluation
+sets, paired scorer analysis, training artifacts and the run report. See
+[assignment notes](week_09/PART2.md) and
+[Part 2 report](week_09/part2/RUN_REPORT.md).
+
+| System | Local Qwen judge | general-verifier |
+| --- | ---: | ---: |
+| Direct Qwen | 16.5% | 25.6% |
+| AgentFlow base planner | 16.2% | 30.4% |
+| Part 1 planner | 15.2% | 29.8% |
+| Part 2 task-trained planner | 16.6% | 32.1% |
+
+The report notes that the task-trained planner leads numerically but the
+planner-to-planner differences are not statistically significant.

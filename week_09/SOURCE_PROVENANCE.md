@@ -18,3 +18,13 @@ lack of a demonstrated Flow-GRPO gain. Machine-specific absolute workspace
 paths were normalized to `<training-workspace>`. Full raw console captures were
 omitted; compact training logs, reward traces, scoring logs, and evaluation logs
 remain in `results/logs/`.
+
+
+## Part 2 snapshot
+
+Part 2 code, evaluation outputs, report, and LoRA adapter were transferred from
+the source repository's commit `643a122a6ac9c802984e0d68986502ff563fdc06`,
+which records its contributor and co-author. See
+https://github.com/jiacao-amd/neu-self-improve-ai/commit/643a122a6ac9c802984e0d68986502ff563fdc06.
+The full raw trainer console log was not copied; compact trainer, reward,
+scoring, and evaluation logs remain.

@@ -163,3 +163,24 @@ collaborative source snapshot recorded in [`SOURCE_PROVENANCE.md`](SOURCE_PROVEN
 Machine-specific workspace paths were normalized in retained text logs. Full
 raw console captures were omitted; compact training logs, reward traces,
 scoring logs, evaluation outputs, and the adapter are included.
+
+
+## Part 2 — WebInstruct-verified
+
+Part 2 trains a task-specific Flow-GRPO LoRA planner on the 2025
+WebInstruct-verified training split and evaluates four systems on all 1,000
+test questions. Start with [the assignment notes](PART2.md), [the measured
+report](part2/RUN_REPORT.md), and the [paired-score analysis](part2/analysis.txt).
+The full per-question outputs are preserved in `part2/webinstruct/*.tar.xz`;
+the 77 MB adapter is in
+[`part2/flowgrpo-webinstruct-step25/lora_adapter/`](part2/flowgrpo-webinstruct-step25/lora_adapter/).
+
+| System | Local Qwen judge | general-verifier |
+| --- | ---: | ---: |
+| Direct Qwen | 16.5% | 25.6% |
+| AgentFlow base planner | 16.2% | 30.4% |
+| Part 1 planner | 15.2% | 29.8% |
+| Part 2 task-trained planner | 16.6% | 32.1% |
+
+Planner differences are not statistically significant at 25 steps. See the
+report for scoring limitations and training constraints.
